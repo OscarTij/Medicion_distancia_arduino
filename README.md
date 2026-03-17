@@ -90,6 +90,7 @@ Este tipo de enfoque puede utilizarse en:
 - Sistemas de aprendizaje automático embebidos  
 - Sistemas de medición de bajo costo  
 
-## Autor
+## Autores
 
-Proyecto de estudiante de ingeniería enfocado en la integración de **sistemas embebidos y aprendizaje automático**.
+- Oscar Tijerina Castillo
+- Miguel Angel Villegas Antúnez
